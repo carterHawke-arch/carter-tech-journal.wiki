@@ -1,4 +1,4 @@
-# Tech Journal NET-150 + SYS-250
+# Tech Journal NET-150
 ## Course Journal
 * [[NET-150-01]]
 
